@@ -13,8 +13,8 @@ col1, col2 = st.columns(2)
 with col1:
     st.header('1. Flight Parameters')
     cruise_speed = st.slider('Cruise Speed (Knots TAS):', min_value=250, max_value=600, value=450, step=10)
-    distance = st.slider('Distance to Target (Nautical Miles - one way):', min_value=10, value=150, step=10)
-    combat_time = st.slider('Time on Target / Combat (Minutes):', min_value=0, value=10, step=1 )
+    distance = st.slider('Distance to Target (Nautical Miles - one way):', min_value=10, max_value=500, value=150, step=10)
+    combat_time = st.slider('Time on Target / Combat (Minutes):', min_value=0, max_valu=60, value=10, step=1 )
 
 with col2:
     st.header('2. Loadout & Fuel')
