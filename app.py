@@ -36,7 +36,7 @@ with col2:
     else:
         total_capacity = internal_fuel + 7000
 
-        st.info(f'Total Fuel Capacity: {total_capacity} lbs')
+    st.info(f'Total Fuel Capacity: {total_capacity} lbs')
 
     st.write('---')
 
