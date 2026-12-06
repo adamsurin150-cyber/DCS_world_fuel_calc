@@ -80,7 +80,7 @@ st.header('4. Flight Status')
 
 if remaining_fuel < 0:
     st.error('You will run out of fuel befor you return to base!!!')
-    st.write(f'You are short by **{abs{remaining_fuel}:.0f} lbs**')
+    st.write(f'You are short by **{abs(remaining_fuel):.0f} lbs**')
 elif remaining_fuel < bingo_fuel:
     st.warning('You will hit bingo fuel!!!')
     st.write(f'Fuel at bingo: **{remaining_fuel:.0f} lbs** (Reserve is {bingo_fuel} lbs)')
