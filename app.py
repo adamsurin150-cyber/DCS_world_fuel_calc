@@ -87,8 +87,15 @@ elif remaining_fuel < bingo_fuel:
 else:
     st.success('You will have enough fuel to complete the mission and return')
 
+    #fuel progress bar
+    fuel_percentage = max(0.0, min(1.0,
+remaining_fuel / total_capacity))
+    st.write('Remaining Fuel:')
+    st.progress(fuel_percentage)
+
 #lil. tip
 st.info('Little tip: Remember that afterburner (AB) burns up to 40,000+ lbs/hr if you use it while you are at low altitute')
 
 st.write('---')
 st.write('Build for DCS World. Safe flying!')
+
