@@ -47,3 +47,49 @@ st.header('3. Mission Calculations')
 #Fuel flow rates in lbs/minute
 cruise_flow = 60
 combat_flow = 200
+
+#distance to target (one way)
+transit_time = (distance / cruise_speed) * 60
+
+#total flight time 
+total_time = (transit_time * 2) + combat_time
+
+#fuel calculations
+transit_fuel_burn = (transit_time * 2) * cruise_flow
+combat_fuel_burn = combat_time * combat_flow
+total_fuel_burned = transit_fuel_burn + combat_fuel_burn
+
+#Remaining fuel
+remaining_fuel = total_capacity - total_fuel_burned
+
+#bingo - limit of fuel until return 
+bingo_fuel = 1500
+
+#metrics
+c1, c2, c3 = st.columns(3)
+c1.metric('Total Flight Time',
+f'{total_time:.0f} min')
+c2.metric('Total Fuel Burned',
+f'{total_fuel_burned:.0f} lbs')
+c3.metric('Remaining Fuel',
+f'{remaining_fuel:.0f} lbs')
+
+st.write('---')
+
+#results
+st.header('4. Flight Status')
+
+if remaining_fuel < 0:
+    st.error('You will run out of fuel befor you return to base!!!')
+    st.write(f'You are short by **{abs{remaining_fuel}:.0f} lbs**')
+elif remaining_fuel < bingo_fuel:
+    st.warning('You will hit bingo fuel!!!')
+    st.write(f'Fuel at bingo: **{remaining_fuel:.0f} lbs** (Reserve is {bingo_fuel} lbs)')
+else:
+    st.success('You will have enough fuel to complete the mission and return')
+
+#lil. tip
+st.info('Little tip: Remember that afterburner (AB) burns up to 40,000+ lbs/hr if you use it while you are at low altitute')
+
+st.write('---')
+st.write('Build for DCS World. Safe flying!')
