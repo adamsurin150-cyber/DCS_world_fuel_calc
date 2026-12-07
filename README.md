@@ -7,8 +7,8 @@ A streamlit web application designed for DCS World to calculate 'Realistic' fuel
 - Calculates transit fuel, combat fuel and total flight time
 - Bingo fuel warnings
 
-#Live demo: https://dcsworldfuelcalc-dhycamkrre8dotzubgvhqu.streamlit.app/#3-mission-calculations
+#Live demo: https://d1489ada.f-16-fuel-calc.pages.dev
 
   # How to run locally
-  1. Install Streamlit: 'py -m pip install streamli'
-  2. Run the app: 'py -m streamlit run app.py
+  1. Install Streamlit: 'py -m pip install streamlit'
+  2. Run the app: 'py -m streamlit run app.py'
