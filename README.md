@@ -6,7 +6,6 @@ This project is quite practical tool for planning how much fuel you will roughfl
 
 # Screenshot 
 <img width="1535" height="773" alt="Snímka obrazovky 2026-12-09 191405" src="https://github.com/user-attachments/assets/c4ef2f28-90f5-4391-8a04-21194ad9a5d5" />
-<img width="1535" height="816" alt="Snímka obrazovky 2026-12-06 203212" src="https://github.com/user-attachments/assets/0d3a309b-3974-4fde-95f1-844913df0674" />
 <img width="860" height="538" alt="image" src="https://github.com/user-attachments/assets/d7292e9b-fbec-4acd-8e2d-1449ffca3103" />
 F-16C Viper from DCS ↑↑↑
 
